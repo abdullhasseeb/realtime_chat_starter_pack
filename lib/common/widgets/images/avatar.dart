@@ -1,10 +1,10 @@
 import 'dart:typed_data';
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:chat_app/common/widgets/containers/circular_container.dart';
-import 'package:chat_app/common/widgets/shimmer/shimmer_effect.dart';
-import 'package:chat_app/utils/constants/colors.dart';
-import 'package:chat_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
+import '../../../utils/constants/colors.dart';
+import '../../../utils/helpers/helper_functions.dart';
+import '../containers/circular_container.dart';
+import '../shimmer/shimmer_effect.dart';
 
 class UPAvatar extends StatelessWidget {
   const UPAvatar({
