@@ -7,7 +7,7 @@ plugins {
 android {
     namespace = "com.example.realtime_chat"
     compileSdk = 37
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "30.0.16248370"
 
     compileOptions {
         isCoreLibraryDesugaringEnabled = true
